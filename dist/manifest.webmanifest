@@ -1,0 +1,16 @@
+{
+  "name": "BriefReady — Marshall_Phoenix",
+  "short_name": "BriefReady",
+  "description": "From a messy request to a clear project scope - with nothing guessed. Works online and offline.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0B0D17",
+  "theme_color": "#5B4DFB",
+  "icons": [
+    {
+      "src": "/marshall-phoenix.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg"
+    }
+  ]
+}
